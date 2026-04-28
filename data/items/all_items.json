@@ -29,8 +29,8 @@
     "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389031_randuins-omen.webp",
     "desc": "Khắc chế sát thương chí mạng"
   },
-   "ngungdongbocthep": {
-    "name": "Ngưng Đọng Bọc Thép",
+   "ngungdongmaphap": {
+    "name": "Ngưng Đọng Ma Pháp",
     "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389628_stasis-enchant.webp",
     "desc": "Trở nên miễn nhiễm sát thương"
   },
@@ -73,5 +73,60 @@
     "name": "Giải Thuật Ma Pháp",
     "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389685_quicksilver-enchant.webp",
     "desc": "Loại bỏ khống chế"
+  },
+   "loinhactuvong": {
+    "name": "Lời Nhắc Tử Vong",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753301062_mortal-reminder.webp",
+    "desc": "Xuyên giáp % và giảm hồi máu của địch"
+  },
+   "thuongphuchanserylda": {
+    "name": "Thương Phục Hận Serylda",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753302257_yordle-seryldas-grudge.webp",
+    "desc": "Xuyên giáp % và làm chậm"
+  },
+   "cungchangvang": {
+    "name": "Cung Chạng Vạng",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753305038_terminus.webp",
+    "desc": "Tăng Xuyên giáp, xuyên kháng phép, Giáp và Kháng phép"
+  },
+   "sachchieuhonthuctinh": {
+    "name": "Sách Chiêu Hồn Thức Tỉnh",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753388545_soulstealer.webp",
+    "desc": "Tham gia hạ gục sẽ cho tốc độ di chuyển và giảm hồi chiêu"
+  },
+   "ngocvocuc": {
+    "name": "Ngọc Vô Cực",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753388486_yordle-infinity-orb.webp",
+    "desc": "Kỹ năng gây thêm sát thương"
+  },
+   "nothandominik": {
+    "name": "Nỏ Thần Dominik",
+    "icon": "https://wr-meta.com/uploads/posts/2026-03/1774953440_lord-dominiks-regards.webp",
+    "desc": "Xuyên giáp và sát thương cộng thêm"
+  },
+   "buariusatthan": {
+    "name": "Búa Rìu Sát Thần",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753303444_divine-sunderer.webp",
+    "desc": "Tấn công theo % máu"
+  },
+   "matnadoadayliandry": {
+    "name": "Mặt Nạ Đọa Đày Liandry",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753388368_yorlde-liandrys-torment.webp",
+    "desc": "Kỹ năng gây thêm sát thương"
+  },
+   "guomsuyvong": {
+    "name": "Gươm Suy Vong",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753300221_blade-of-the-ruined-king.webp",
+    "desc": "Đòn đánh gây thêm sát thương"
+  },
+   "kiemacxa": {
+    "name": "Kiếm Ác Xà",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753303456_serpents-fang.webp",
+    "desc": "Phản lá chắn"
+  },
+   "dinhbahaitinh": {
+    "name": "Đinh Ba Hải Tinh",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753388583_oceanids-trident.webp",
+    "desc": "Giảm lá chăn của địch"
   }
 }
