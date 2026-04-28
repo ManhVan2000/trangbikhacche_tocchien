@@ -1,0 +1,62 @@
+{
+   "giapgai": {
+    "name": "Giáp Gai",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389035_thornmail.webp",
+    "desc": "Phản lại sát thương và giảm khả năng hồi máu của kẻ địch"
+  },
+   "gangtaybanggia": {
+    "name": "Găng tay băng giá",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389028_iceborn-gauntlet.webp",
+    "desc": "Đòn đánh tạo ra vùng làm chậm"
+  },
+   "matnavuctham": {
+    "name": "Mặt Nạ Vực Thẳm",
+    "icon": "https://wr-meta.com/uploads/posts/2026-01/1767912720_abyssal-mask.webp",
+    "desc": "Giảm kháng phép của các kẻ địch xung quanh và tăng kháng phép của bản thân"
+  },
+   "giaythepgai": {
+    "name": "Giày Thép Gai",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389651_plated-steelcaps.webp",
+    "desc": "Tăng Giáp"
+  },
+   "giapthienthan": {
+    "name": "Giáp Thiên Thần",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753300268_guardian-angel.webp",
+    "desc": "Hồi sinh sau khi bị hạ gục"
+  },
+   "khienbangranduin": {
+    "name": "Khiên Băng Randuin",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389031_randuins-omen.webp",
+    "desc": "Khắc chế sát thương chí mạng"
+  },
+   "ngungdongbocthep": {
+    "name": "Ngưng Đọng Bọc Thép",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389628_stasis-enchant.webp",
+    "desc": "Trở nên miễn nhiễm sát thương"
+  },
+   "vuongmiensuyvong": {
+    "name": "Vương Miệng Suy Vong",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753388234_crown-of-the-shattered-queen.webp",
+    "desc": "Chặn một kỹ năng của địch"
+  },
+   "aochoangbongtoi": {
+    "name": "Áo Choàng Bóng Tối",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753302335_edge-of-night.webp",
+    "desc": "Chặn một kỹ năng của địch"
+  },
+   "mongvuotsterak": {
+    "name": "Móng Vuốt Sterak",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753305021_steraks-gage.webp",
+    "desc": "Tạo khiên khi chịu sát thương"
+  },
+   "daychuyennangdong": {
+    "name": "Dây Chuyền Năng Động",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389710_locket-enchant.webp",
+    "desc": "Khiên cho toàn đội"
+  },
+   "thachgiapnangdong": {
+    "name": "Thạch Giáp Năng Động",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389735_stoneplate-enchant.webp",
+    "desc": "Lá chắn"
+  }
+}
