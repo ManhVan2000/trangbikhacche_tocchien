@@ -58,5 +58,20 @@
     "name": "Thạch Giáp Năng Động",
     "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389735_stoneplate-enchant.webp",
     "desc": "Lá chắn"
+  },
+   "giaplietsi": {
+    "name": "Giáp Liệt Sĩ",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389106_dead-mans-plate.webp",
+    "desc": "Tăng tốc độ di chuyển"
+  },
+   "timbang": {
+    "name": "Tim Băng",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389159_frozen-heart.webp",
+    "desc": "Giảm tốc độ đánh của kẻ địch"
+  },
+   "giaithuatmaphap": {
+    "name": "Giải Thuật Ma Pháp",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389685_quicksilver-enchant.webp",
+    "desc": "Loại bỏ khống chế"
   }
 }
