@@ -128,5 +128,15 @@
     "name": "Đinh Ba Hải Tinh",
     "icon": "https://wr-meta.com/uploads/posts/2025-07/1753388583_oceanids-trident.webp",
     "desc": "Giảm lá chăn của địch"
+  },
+   "cuaxichhoaky": {
+    "name": "Cưa Xích Hóa Kỹ",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753304959_chempunk-chainsword.webp",
+    "desc": "Giảm lượng hồi máu của kẻ địch"
+  },
+   "quythumorello": {
+    "name": "Quỷ Thư Morello",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753388237_morellonomicon.webp",
+    "desc": "Sát thương phép giảm khả năng hồi máu của địch"
   }
 }
