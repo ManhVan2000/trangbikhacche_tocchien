@@ -138,5 +138,45 @@
     "name": "Quỷ Thư Morello",
     "icon": "https://wr-meta.com/uploads/posts/2025-07/1753388237_morellonomicon.webp",
     "desc": "Sát thương phép giảm khả năng hồi máu của địch"
+  },
+   "giaythuyngan": {
+    "name": "Giày Thủy Ngân",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389863_mercurys-treads.webp",
+    "desc": "Tăng kháng phép"
+  },
+   "giapthiennhien": {
+    "name": "Giáp Thiên Nhiên",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389153_force-of-nature.webp",
+    "desc": "Cộng dồn kháng phép và tốc độ di chuyển"
+  },
+   "chuygaimalmortius": {
+    "name": "Chùy Gai Malmortius",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753301577_maw-of-malmortius.webp",
+    "desc": "Nhận là chắn phép khi chịu sát thương"
+  },
+   "daotim": {
+    "name": "Đao Tím",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753302068_wits-end.webp",
+    "desc": "Đòn đánh thường gây thêm sát thương"
+  },
+   "chiengiaprucdo": {
+    "name": "Chiến Giáp Rực Đỏ",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753389236_amaranths-twinguard.webp",
+    "desc": "Độ chống chịu trong giao tranh"
+  },
+   "truongphalerylai": {
+    "name": "Trượng Pha Lê Rylai",
+    "icon": "https://wr-meta.com/uploads/posts/2025-07/1753388390_rylais-crystal-scepter.webp",
+    "desc": "Kỹ năng làm chậm kẻ địch"
+  },
+   "mattim": {
+    "name": "Mắt Tím",
+    "icon": "https://wr-meta.com/uploads/posts/2024-02/1709247225_2055_class_t1_controlward_11zon.webp",
+    "desc": "Khắc chế kỹ năng tàng hình và hiện các loại bẫy, mắt của kẻ địch"
+  },
+   "mayquet": {
+    "name": "Máy Quét",
+    "icon": "https://wr-meta.com/uploads/posts/2024-02/1709247128_sweeping_lens_11zon.webp",
+    "desc": "Quét một vùng xung quanh, hiện các tướng đang ẩn nấp và vô hiệu hóa mắt của địch trong 10 giây"
   }
 }
